@@ -1,1 +1,3 @@
 Testando o wiki do github
+
+![github](https://assets-cdn.github.com/images/modules/open_graph/github-mark.png)
